@@ -32,6 +32,6 @@ CBST 训练器是一个面向中文用户的沟通与思维练习工具。它把
 
 - [打开训练器](https://cbst-dialogue-mvp.vercel.app)
 - [阅读全站使用手册](https://cbst-dialogue-mvp.vercel.app/manual.html)
-- 后续可在本 Wiki 阅读第一次使用、模块说明、FAQ、版本记录与使用边界。
+- [查看第一次使用指南](第一次使用)
 
 > 本工具用于沟通学习与自我观察，不构成心理诊断、治疗建议、医疗意见或危机干预。
